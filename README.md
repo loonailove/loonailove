@@ -11,8 +11,6 @@
 <a href="https://loonailove.github.io"><img src="assets/num-1.svg" width="24.9%" align="top" alt="94% shot detection"></a><a href="https://github.com/loonailove/supercapacitor-analyzer"><img src="assets/num-2.svg" width="24.9%" align="top" alt="19/20 capacitors identified"></a><a href="https://github.com/lupsalexandra33/container-vuln-scanner"><img src="assets/num-3.svg" width="24.9%" align="top" alt="1,808 findings calibrated"></a><a href="https://github.com/AlexToader1/CityPulse"><img src="assets/num-4.svg" width="24.9%" align="top" alt="1st place at itfest, 40 teams"></a>
 <img src="assets/h-opensource.svg" width="100%" align="top" alt="open source">
 <img src="assets/opensource.svg" width="100%" align="top" alt="working towards my first merged pull requests through cdl. cdl, first pr, in progress.">
-<img src="assets/h-timeline.svg" width="100%" align="top" alt="timeline">
-<img src="assets/timeline.svg" width="100%" align="top" alt="experience timeline from 2024 to summer 2027">
 <img src="assets/h-stack.svg" width="100%" align="top" alt="stack">
 <img src="assets/stack.svg" width="100%" align="top" alt="c, c++, python, go, java, javascript, typescript, bash, spring boot, next.js, flask, tensorflow, docker, linux, git">
 <a href="mailto:daianagab29@gmail.com"><img src="assets/footer.svg" width="100%" align="top" alt="want to chat? say hi at daianagab29@gmail.com"></a>
